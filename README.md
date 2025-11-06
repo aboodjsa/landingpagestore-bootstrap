@@ -21,7 +21,11 @@ This project is part of my GOMYCODE coursework to demonstrate front-end design a
 ---
 
 ## Screenshots
-*(Add your screenshots here once you capture desktop & mobile views)*
+###  Desktop View
+![Desktop View](screenshots\screenshoot.png)
+
+### Mobile View
+![Mobile View](screenshots\screenshoot4.png)
 
 ---
 
