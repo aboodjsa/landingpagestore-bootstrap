@@ -1,0 +1,52 @@
+/* 
+   CUSTOM STYLE SHEET
+   Author: Abood Jamal Salim
+   Project: Responsive Store Landing Page
+ */
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* HERO SECTION BACKGROUND IMAGE */
+.hero {
+  background: url("images/hero.webp") center/cover no-repeat;
+  height: 90vh;
+}
+
+/* RESPONSIVENESS FOR SMALL DEVICES */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/* PRODUCT CARD IMAGE SETTINGS */
+.card img {
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* CONTACT FORM STYLE */
+#contact form input,
+#contact form textarea {
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* BUTTONS HOVER EFFECT */
+.btn-outline-dark:hover,
+.btn-warning:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+/* FOOTER LINKS HOVER EFFECT */
+footer a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- 
+       Project: Responsive Store Landing Page
+       Author: Abood Jamal Salim
+ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Store Landing Page | Abood Jamal Salim</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon (Kenyan Flag) -->
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Kenya.svg">
+</head>
+
+
+<body>
+  <!-- HEADER / NAVIGATION BAR SECTION -->
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <!-- Brand / Logo -->
+      <a class="navbar-brand fw-bold text-light" href="#">
+        <img src="images/logo.jpg" width="80" alt="Kenyan Flag" class="me-2">
+        Safari Store
+      </a>
+
+      <!-- Navbar Toggler (for mobile view) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto text-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!--HERO SECTION-->
+  <section id="home" class="hero d-flex align-items-center text-center text-light">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Discover Quality Products</h1>
+      <p class="lead mb-4">Shop the latest trends with fast delivery across Kenya.</p>
+      <a href="#products" class="btn btn-warning btn-lg">Shop Now</a>
+    </div>
+  </section>
+
+  <!--PRODUCT SECTION
+       Features 4 Bootstrap product cards with images & buttons-->
+  <section id="products" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-5">Our Featured Products</h2>
+
+      <div class="row g-4">
+        <!-- ===== Product Card 1 ===== -->
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/safari hat.jpg" class="card-img-top" alt="Safari Hat">
+            <div class="card-body">
+              <h5 class="card-title">Safari Hat</h5>
+              <p class="card-text">Lightweight and stylish hat perfect for adventures under the Kenyan sun.</p>
+              <a href="#contact" class="btn btn-outline-dark">Shop Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Product Card 2 ===== -->
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/leather-bag.webp" class="card-img-top" alt="Leather Backpack">
+            <div class="card-body">
+              <h5 class="card-title">Leather Backpack</h5>
+              <p class="card-text">Durable handmade Kenyan leather backpack designed for daily use.</p>
+              <a href="#contact" class="btn btn-outline-dark">Shop Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Product Card 3 ===== -->
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/safari-shoes.jpg" class="card-img-top" alt="Canvas Shoes">
+            <div class="card-body">
+              <h5 class="card-title">Canvas Shoes</h5>
+              <p class="card-text">Comfortable and durable canvas shoes for any occasion.</p>
+              <a href="#contact" class="btn btn-outline-dark">Shop Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Product Card 4 ===== -->
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/bottle.jpg" class="card-img-top" alt="Travel Water Bottle">
+            <div class="card-body">
+              <h5 class="card-title">Travel Water Bottle</h5>
+              <p class="card-text">Eco-friendly reusable bottle to keep you hydrated on every trip.</p>
+              <a href="#contact" class="btn btn-outline-dark">Shop Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--CONTACT SECTION
+       Includes a simple Bootstrap form for messages -->
+  <section id="contact" class="py-5 text-center text-light bg-dark">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Contact Us</h2>
+      <p class="mb-4">Got questions or feedback? Reach us through the form below.</p>
+
+      <!-- Contact Form -->
+      <form class="mx-auto" style="max-width: 500px;">
+        <input type="text" class="form-control mb-3" placeholder="Your Name" required>
+        <input type="email" class="form-control mb-3" placeholder="Your Email" required>
+        <textarea class="form-control mb-3" rows="4" placeholder="Your Message" required></textarea>
+        <button class="btn btn-warning w-100">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+    <!-- FOOTER SECTION 
+       Includes brand, navigation links, contact info, and social icons -->
+  <footer class="text-light bg-dark pt-5 pb-4">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        
+        <!-- ===== Column 1: Brand About ===== -->
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold text-warning mb-3">safari Store</h5>
+          <p>Delivering authentic and high-quality Kenyan-made products right to your doorstep.  
+          Supporting local artisans, travelers, and dreamers — proudly made in Kenya 🇰🇪.</p>
+        </div>
+
+        <!-- ===== Column 2: Quick Navigation ===== -->
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold text-warning mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="#home" class="text-light text-decoration-none"><i class="bi bi-house-door me-2"></i>Home</a></li>
+            <li class="mb-2"><a href="#products" class="text-light text-decoration-none"><i class="bi bi-bag me-2"></i>Products</a></li>
+            <li class="mb-2"><a href="#contact" class="text-light text-decoration-none"><i class="bi bi-envelope me-2"></i>Contact</a></li>
+            <li class="mb-2"><a href="#" class="text-light text-decoration-none"><i class="bi bi-info-circle me-2"></i>About Us</a></li>
+            <li><a href="#" class="text-light text-decoration-none"><i class="bi bi-question-circle me-2"></i>FAQs</a></li>
+          </ul>
+        </div>
+
+        <!-- ===== Column 3: Contact Info & Socials ===== -->
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold text-warning mb-3">Get In Touch</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Nairobi, Kenya</p>
+          <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+254 712 345 678</p>
+          <p class="mb-3"><i class="bi bi-envelope-fill me-2"></i>info@aboodstore.com</p>
+
+          <!-- Social Media Icons -->
+          <div class="d-flex justify-content-center justify-content-md-start">
+            <a href="#" class="text-light fs-5 me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-light fs-5 me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-light fs-5 me-3"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-light fs-5 me-3"><i class="bi bi-tiktok"></i></a>
+            <a href="https://wa.me/254712345678" target="_blank" class="text-light fs-5"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-light">
+      <div class="text-center small">
+        <p class="mb-0">&copy; 2025 <strong>Abood Jamal Salim</strong> | Responsive Store Landing Page | Designed with ❤️ in Kenya 🇰🇪</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</body>
+</html>
