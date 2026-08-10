@@ -21,7 +21,7 @@ This project is part of my GOMYCODE coursework to demonstrate front-end design a
 ---
 
 ## Screenshots
-###  Desktop View
+### Desktop View
 ![Desktop View](screenshots\screenshoot.png)
 
 ### Mobile View
@@ -37,16 +37,16 @@ This project is part of my GOMYCODE coursework to demonstrate front-end design a
 ---
 
 ## Design Choices
-- Used a **dark and warm tone** palette inspired by Kenyan safari and culture.  
-- Focused on **simplicity** and **readability** for mobile users.  
-- Integrated **Bootstrap grid** to maintain balance and responsiveness.
+- Applied **dark and warm color theme** reflecting Kenyan culture and safari.  
+- Ensured that there is **clarity and simplicity** in the design for mobile users.  
+- Used the Bootstrap **grid** to create balance.
 
 ---
 
-## Learning Outcome
-- Mastered Bootstrap components (Navbar, Cards, Grid, Buttons)  
-- Improved responsive design using **media queries**  
-- Practiced using clean, commented code and modern layout techniques.
+## Learning Outcomes
+- Learned how to use Bootstrap components (Navbar, Cards, Grid, Buttons)  
+- Learned to make my website more responsive through **media queries**  
+- Practiced writing well-commented and clean code
 
 ---
 
